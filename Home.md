@@ -1,1 +1,1 @@
-# Welcome to the JaJaLand-Backend wiki!
+# Welcome to the JaJaLand wiki!
